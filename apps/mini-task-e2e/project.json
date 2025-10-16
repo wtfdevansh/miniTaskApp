@@ -1,0 +1,28 @@
+{
+  "root": "apps/mini-task-e2e",
+  "sourceRoot": "apps/mini-task-e2e/src",
+  "projectType": "application",
+  "targets": {
+    "e2e": {
+      "executor": "@nrwl/cypress:cypress",
+      "options": {
+        "cypressConfig": "apps/mini-task-e2e/cypress.json",
+        "devServerTarget": "mini-task:serve:development"
+      },
+      "configurations": {
+        "production": {
+          "devServerTarget": "mini-task:serve:production"
+        }
+      }
+    },
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["apps/mini-task-e2e/**/*.{js,ts}"]
+      }
+    }
+  },
+  "tags": [],
+  "implicitDependencies": ["mini-task"]
+}

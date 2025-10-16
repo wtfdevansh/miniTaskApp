@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "projects": {
+    "mini-task": "apps/mini-task",
+    "mini-task-e2e": "apps/mini-task-e2e"
+  }
+}
