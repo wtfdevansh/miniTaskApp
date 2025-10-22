@@ -1,0 +1,26 @@
+{
+  "projectType": "library",
+  "root": "libs/features/about",
+  "sourceRoot": "libs/features/about/src",
+  "prefix": "nx-mini-task-manager",
+  "targets": {
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/features/about"],
+      "options": {
+        "jestConfig": "libs/features/about/jest.config.js",
+        "passWithNoTests": true
+      }
+    },
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "options": {
+        "lintFilePatterns": [
+          "libs/features/about/src/**/*.ts",
+          "libs/features/about/src/**/*.html"
+        ]
+      }
+    }
+  },
+  "tags": []
+}

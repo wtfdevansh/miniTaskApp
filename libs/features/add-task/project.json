@@ -1,0 +1,26 @@
+{
+  "projectType": "library",
+  "root": "libs/features/add-task",
+  "sourceRoot": "libs/features/add-task/src",
+  "prefix": "nx-mini-task-manager",
+  "targets": {
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/features/add-task"],
+      "options": {
+        "jestConfig": "libs/features/add-task/jest.config.js",
+        "passWithNoTests": true
+      }
+    },
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "options": {
+        "lintFilePatterns": [
+          "libs/features/add-task/src/**/*.ts",
+          "libs/features/add-task/src/**/*.html"
+        ]
+      }
+    }
+  },
+  "tags": []
+}

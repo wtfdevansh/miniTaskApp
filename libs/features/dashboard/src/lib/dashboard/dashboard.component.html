@@ -1,0 +1,9 @@
+<h2>Task Dashboard</h2>
+
+<input type="text" placeholder="Search tasks..." [(ngModel)]="searchTerm" />
+
+<ul>
+  <li *ngFor="let task of (tasks$ | async) | filter:searchTerm" [nxMiniTaskManagerAppHighlightDone]="task.completed">
+    {{ task.title }} - <strong>{{ task.completed ? 'Done' : 'Pending' }}</strong>
+  </li>
+</ul>

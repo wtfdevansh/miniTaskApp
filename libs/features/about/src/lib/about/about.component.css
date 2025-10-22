@@ -1,0 +1,19 @@
+.about-page {
+    padding: 16px;
+    max-width: 600px;
+    margin: auto;
+  
+    h2 {
+      margin-bottom: 12px;
+    }
+  
+    ul {
+      list-style: disc;
+      padding-left: 20px;
+    }
+  
+    p {
+      margin-bottom: 12px;
+    }
+  }
+  

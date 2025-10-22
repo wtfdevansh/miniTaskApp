@@ -1,7 +1,13 @@
 {
   "version": 2,
   "projects": {
+    "core": "libs/core",
+    "features-about": "libs/features/about",
+    "features-add-task": "libs/features/add-task",
+    "features-dashboard": "libs/features/dashboard",
     "mini-task": "apps/mini-task",
-    "mini-task-e2e": "apps/mini-task-e2e"
+    "mini-task-e2e": "apps/mini-task-e2e",
+    "shared": "libs/shared",
+    "state": "libs/state"
   }
 }

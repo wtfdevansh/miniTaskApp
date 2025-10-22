@@ -14,7 +14,20 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@nx-mini-task-manager/core": ["libs/core/src/index.ts"],
+      "@nx-mini-task-manager/features/about": [
+        "libs/features/about/src/index.ts"
+      ],
+      "@nx-mini-task-manager/features/add-task": [
+        "libs/features/add-task/src/index.ts"
+      ],
+      "@nx-mini-task-manager/features/dashboard": [
+        "libs/features/dashboard/src/index.ts"
+      ],
+      "@nx-mini-task-manager/shared": ["libs/shared/src/index.ts"],
+      "@nx-mini-task-manager/state": ["libs/state/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }
